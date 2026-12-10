@@ -1,0 +1,4 @@
+The corners are fixed and must take certain positions if left empty
+ie. top left is F and top right is 7
+We can traverse the grid and note the 4 surroundings of it and see what possible ones we can put inside
+
